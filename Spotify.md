@@ -36,6 +36,6 @@ Because your are using Covers on your own computer you have to create an own app
   }
 ```
 11. save the appsettings.json file and start Covers
-12. point your browser to the Cover URL (default: http://localhost:5000) 
+12. point your browser to the Cover URL, in the above example http://192.168.1.22:5000 (default: http://localhost:5000) 
 13. you should be redirected to Spotify and must login (if not already done), after that approve the app that it can access your data
 14. you will be redirected to the Covers overview page and your Spotify albums will be added
