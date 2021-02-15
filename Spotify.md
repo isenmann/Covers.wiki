@@ -20,7 +20,21 @@ Because your are using Covers on your own computer you have to create an own app
 7. save the settings (button on the bottom)
 8. on the left click on 'Show client secret'
 9. copy ClientID and ClientSecret to the appsettings.json file of Covers, there is a Spotify section
-10. copy also the redirect URI from step 6 into the appsettings.json file
+10. copy also the redirect URI from step 6 into the appsettings.json file. It should look something like this:
+```
+"Kestrel": {
+    "Endpoints": {
+      "Http": {
+        "Url": "http://0.0.0.0:5000"
+      }
+    }
+  },
+  "Spotify": {
+    "ClientID": "414ef7d7b942c48fe6e7a8b089c0c8",
+    "ClientSecret": "201c3d1df4ad1a4c83937cf99a6d9",
+    "CallbackUri": "http://192.168.1.22:5000/Spotify/Callback"
+  }
+```
 11. save the appsettings.json file and start Covers
 12. point your browser to the Cover URL (default: http://localhost:5000) 
 13. you should be redirected to Spotify and must login (if not already done), after that approve the app that it can access your data
