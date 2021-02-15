@@ -12,7 +12,7 @@ Because your are using Covers on your own computer you have to create an own app
 3. click on the button 'Create An App' on the upper right on your dashboard
 4. Add **Covers** as the app name, type any text you want as app description and check the two checkboxes below to accept the terms of service, click 'Create'
 5. after that click on 'Edit settings' on the upper right in the dashboard
-6. add as Redirect URI "https://localhost:5000/Spotify/Callback" and click 'Add'. **IMPORTANT: Change 'localhost' with the IP address of your PC where Covers is running, also change port 5000 to the port you have specified in the appsettings.json file (can be found in the root directory of Covers) in the Kestrel section (default: 5000)**
+6. add as Redirect URI "http://localhost:5000/Spotify/Callback" and click 'Add'. **IMPORTANT: Change 'localhost' with the IP address of your PC where Covers is running, also change port 5000 to the port you have specified in the appsettings.json file (can be found in the root directory of Covers) in the Kestrel section (default: 5000)**
 7. save the settings (button on the bottom)
 8. on the left click on 'Show client secret'
 9. copy ClientID and ClientSecret to the appsettings.json file of Covers, there is a Spotify section
