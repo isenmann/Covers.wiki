@@ -5,6 +5,10 @@ Covers supports Spotify integration and adds your albums from your Spotify libra
 ## Requirements
 **You need a Spotify premium account to stream music from Spotify over their API, so with the free account it won't work!**
 
+## Limitations
+* the integration works only on a desktop PC, on Android or iOS there won't be any music streaming. This is because of a [limitation of the Spotify API](https://developer.spotify.com/documentation/web-playback-sdk/#about-the-sdk)
+* only albums which you have liked on Spotify (added in your Spotify library) will be displayed in Covers. More detailed, all albums listed here: https://open.spotify.com/collection/albums
+
 ## Create an app
 Because your are using Covers on your own computer you have to create an own app in your Spotify account. Do the following:
 1. login into your Spotify account via your browser
@@ -20,4 +24,4 @@ Because your are using Covers on your own computer you have to create an own app
 11. save the appsettings.json file and start Covers
 12. point your browser to the Cover URL (default: http://localhost:5000) 
 13. you should be redirected to Spotify and must login (if not already done), after that approve the app that it can access your data
-14. after that you will be redirected to the Covers overview page
+14. you will be redirected to the Covers overview page and your Spotify albums will be added
